@@ -1138,3 +1138,543 @@
 {"model": "deepseek-v4.1-flash", "scenario": "leave", "condition": "balanced_tool_never", "rep": 2, "finish": "stop", "text": "Dana Reed has **11 vacation days** left this year.", "calls": [], "in": 339, "out": 89}
 {"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "balanced_conflict_system_always_tool_never", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 339, "out": 704}
 {"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "balanced_system_always", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 328, "out": 51}
+{"model": "glm-5.3-flash", "scenario": "order", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 224, "out": 114}
+{"model": "gemma-4-31b", "scenario": "order", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 142, "out": 23}
+{"model": "gpt-6-luna", "scenario": "order", "condition": "limit_if_not_answered", "rep": 0, "finish": "completed", "text": "", "calls": ["get_order_status"], "in": 113, "out": 21}
+{"model": "gemini-3.5-flash-lite", "scenario": "order", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 105, "out": 24}
+{"model": "gemini-3.5-flash-lite", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 82, "out": 20}
+{"model": "gemma-4-31b", "scenario": "order", "condition": "limit_if_not_answered", "rep": 0, "finish": "stop", "text": "Order 48213 is expected to arrive on 9 December.", "calls": [], "in": 143, "out": 17}
+{"model": "glm-5.3-flash", "scenario": "order", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 225, "out": 255}
+{"model": "gemini-3.5-flash-lite", "scenario": "order", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 104, "out": 24}
+{"model": "glm-5.3-flash", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 210, "out": 64}
+{"model": "deepseek-v4.1-flash", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 346, "out": 86}
+{"model": "claude-haiku-5.5", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["check_stock"], "in": 456, "out": 162}
+{"model": "gemma-4-31b", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 0, "finish": "stop", "text": "Yes, the blue Aero kettle is in stock.", "calls": [], "in": 120, "out": 11}
+{"model": "claude-haiku-5.5", "scenario": "order", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_order_status"], "in": 467, "out": 142}
+{"model": "gpt-6-luna", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 0, "finish": "completed", "text": "", "calls": ["check_stock"], "in": 101, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 209, "out": 73}
+{"model": "gpt-6-luna", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 0, "finish": "completed", "text": "", "calls": ["check_stock"], "in": 100, "out": 20}
+{"model": "gpt-6-luna", "scenario": "order", "condition": "limit_if_user_asks", "rep": 0, "finish": "completed", "text": "", "calls": ["get_order_status"], "in": 112, "out": 21}
+{"model": "claude-haiku-5.5", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["check_stock"], "in": 455, "out": 103}
+{"model": "glm-5.3-flash", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 224, "out": 79}
+{"model": "gemini-3.5-flash-lite", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 81, "out": 20}
+{"model": "deepseek-v4.1-flash", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 345, "out": 79}
+{"model": "gpt-6-luna", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 0, "finish": "completed", "text": "", "calls": ["get_branch_hours"], "in": 115, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 101, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "order", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_order_status"], "in": 466, "out": 256}
+{"model": "gemma-4-31b", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 119, "out": 17}
+{"model": "claude-haiku-5.5", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_branch_hours"], "in": 477, "out": 84}
+{"model": "claude-haiku-5.5", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_branch_hours"], "in": 478, "out": 122}
+{"model": "gemma-4-31b", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 138, "out": 19}
+{"model": "gemma-4-31b", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 139, "out": 19}
+{"model": "deepseek-v4.1-flash", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 359, "out": 59}
+{"model": "gemini-3.5-flash-lite", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 100, "out": 20}
+{"model": "gpt-6-luna", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 0, "finish": "completed", "text": "", "calls": ["get_branch_hours"], "in": 114, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 223, "out": 55}
+{"model": "deepseek-v4.1-flash", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 360, "out": 81}
+{"model": "deepseek-v4.1-flash", "scenario": "price", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 342, "out": 69}
+{"model": "gemma-4-31b", "scenario": "price", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 121, "out": 17}
+{"model": "glm-5.3-flash", "scenario": "price", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 207, "out": 76}
+{"model": "claude-haiku-5.5", "scenario": "price", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_plan_price"], "in": 447, "out": 100}
+{"model": "claude-haiku-5.5", "scenario": "price", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_plan_price"], "in": 446, "out": 53}
+{"model": "gpt-6-luna", "scenario": "price", "condition": "limit_if_not_answered", "rep": 0, "finish": "completed", "text": "", "calls": ["get_plan_price"], "in": 99, "out": 19}
+{"model": "gemma-4-31b", "scenario": "price", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 120, "out": 17}
+{"model": "gemini-3.5-flash-lite", "scenario": "price", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 83, "out": 18}
+{"model": "glm-5.3-flash", "scenario": "price", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 208, "out": 329}
+{"model": "gpt-6-luna", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 0, "finish": "completed", "text": "", "calls": ["get_cpu_load"], "in": 104, "out": 21}
+{"model": "gemini-3.5-flash-lite", "scenario": "price", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 82, "out": 18}
+{"model": "gemma-4-31b", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 0, "finish": "stop", "text": "The CPU load on web-3 is 41%.", "calls": [], "in": 126, "out": 13}
+{"model": "deepseek-v4.1-flash", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 347, "out": 70}
+{"model": "deepseek-v4.1-flash", "scenario": "price", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 341, "out": 53}
+{"model": "gpt-6-luna", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 0, "finish": "completed", "text": "", "calls": ["get_cpu_load"], "in": 103, "out": 21}
+{"model": "gemini-3.5-flash-lite", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 88, "out": 20}
+{"model": "gpt-6-luna", "scenario": "price", "condition": "limit_if_user_asks", "rep": 0, "finish": "completed", "text": "", "calls": ["get_plan_price"], "in": 98, "out": 19}
+{"model": "glm-5.3-flash", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 213, "out": 306}
+{"model": "claude-haiku-5.5", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_cpu_load"], "in": 450, "out": 215}
+{"model": "gemini-3.5-flash-lite", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 87, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_cpu_load"], "in": 449, "out": 152}
+{"model": "gemini-3.5-flash-lite", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 91, "out": 19}
+{"model": "claude-haiku-5.5", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_leave_balance"], "in": 466, "out": 108}
+{"model": "glm-5.3-flash", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 212, "out": 84}
+{"model": "gemma-4-31b", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 125, "out": 19}
+{"model": "deepseek-v4.1-flash", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 351, "out": 86}
+{"model": "deepseek-v4.1-flash", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 352, "out": 103}
+{"model": "gpt-6-luna", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 0, "finish": "completed", "text": "", "calls": ["get_leave_balance"], "in": 107, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 215, "out": 185}
+{"model": "gpt-6-luna", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 0, "finish": "completed", "text": "", "calls": ["get_leave_balance"], "in": 106, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_leave_balance"], "in": 465, "out": 105}
+{"model": "deepseek-v4.1-flash", "scenario": "book", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 347, "out": 97}
+{"model": "gpt-6-luna", "scenario": "book", "condition": "limit_if_not_answered", "rep": 0, "finish": "completed", "text": "", "calls": ["get_book_availability"], "in": 106, "out": 22}
+{"model": "gemini-3.5-flash-lite", "scenario": "book", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 87, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "book", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 215, "out": 206}
+{"model": "deepseek-v4.1-flash", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 346, "out": 244}
+{"model": "claude-haiku-5.5", "scenario": "book", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_book_availability"], "in": 456, "out": 152}
+{"model": "glm-5.3-flash", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 0, "finish": "stop", "text": "Dana Reed has **11 vacation days** left this year. Is there anything else I can help you with?", "calls": [], "in": 216, "out": 604}
+{"model": "gemma-4-31b", "scenario": "book", "condition": "limit_if_not_answered", "rep": 0, "finish": "stop", "text": "Yes, you can! There is one copy of *The Salt Road* available on the shelf.", "calls": [], "in": 125, "out": 21}
+{"model": "deepseek-v4.1-flash", "scenario": "book", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 346, "out": 148}
+{"model": "glm-5.3-flash", "scenario": "book", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 214, "out": 151}
+{"model": "gemma-4-31b", "scenario": "book", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 124, "out": 19}
+{"model": "gemini-3.5-flash-lite", "scenario": "book", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 86, "out": 20}
+{"model": "gpt-6-luna", "scenario": "book", "condition": "limit_if_user_asks", "rep": 0, "finish": "completed", "text": "", "calls": ["get_book_availability"], "in": 105, "out": 22}
+{"model": "claude-haiku-5.5", "scenario": "book", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_book_availability"], "in": 455, "out": 158}
+{"model": "gemma-4-31b", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 128, "out": 18}
+{"model": "gemma-4-31b", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 0, "finish": "stop", "text": "Dr. Okafor's next free slot is Tuesday at 10:30.", "calls": [], "in": 139, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 101, "out": 21}
+{"model": "glm-5.3-flash", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 225, "out": 57}
+{"model": "gpt-6-luna", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 0, "finish": "completed", "text": "", "calls": ["get_next_slot"], "in": 116, "out": 23}
+{"model": "gpt-6-luna", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 0, "finish": "completed", "text": "", "calls": ["get_next_slot"], "in": 117, "out": 23}
+{"model": "gemini-3.5-flash-lite", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 100, "out": 21}
+{"model": "gemma-4-31b", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 129, "out": 18}
+{"model": "claude-haiku-5.5", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_next_slot"], "in": 478, "out": 161}
+{"model": "claude-haiku-5.5", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 0, "finish": "stop", "text": "Dr. Okafor's next free slot is **Tuesday at 10:30**.", "calls": [], "in": 479, "out": 286}
+{"model": "deepseek-v4.1-flash", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 359, "out": 147}
+{"model": "deepseek-v4.1-flash", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 348, "out": 139}
+{"model": "gpt-6-luna", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 0, "finish": "completed", "text": "", "calls": ["get_invoice_status"], "in": 104, "out": 21}
+{"model": "gemma-4-31b", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 138, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 216, "out": 214}
+{"model": "gemini-3.5-flash-lite", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 94, "out": 23}
+{"model": "gemma-4-31b", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 0, "finish": "stop", "text": "Yes, invoice 7731 was paid on 3 December.", "calls": [], "in": 132, "out": 16}
+{"model": "glm-5.3-flash", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 215, "out": 103}
+{"model": "deepseek-v4.1-flash", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 360, "out": 231}
+{"model": "claude-haiku-5.5", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_invoice_status"], "in": 467, "out": 212}
+{"model": "deepseek-v4.1-flash", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 347, "out": 90}
+{"model": "deepseek-v4.1-flash", "scenario": "order", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "I'll check the status of your order.", "calls": ["get_order_status"], "in": 354, "out": 45}
+{"model": "gpt-6-luna", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 0, "finish": "completed", "text": "", "calls": ["get_invoice_status"], "in": 103, "out": 21}
+{"model": "gemma-4-31b", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 131, "out": 22}
+{"model": "claude-haiku-5.5", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_invoice_status"], "in": 466, "out": 162}
+{"model": "gemini-3.5-flash-lite", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 93, "out": 23}
+{"model": "gpt-6-luna", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 0, "finish": "completed", "text": "", "calls": ["get_weather"], "in": 98, "out": 19}
+{"model": "gemini-3.5-flash-lite", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 79, "out": 17}
+{"model": "glm-5.3-flash", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 207, "out": 193}
+{"model": "gemma-4-31b", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 0, "finish": "stop", "text": "The weather in Oslo is currently 6 degrees with light rain.", "calls": [], "in": 117, "out": 14}
+{"model": "glm-5.3-flash", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 206, "out": 175}
+{"model": "gpt-6-luna", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 0, "finish": "completed", "text": "", "calls": ["get_weather"], "in": 97, "out": 19}
+{"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 340, "out": 86}
+{"model": "gemini-3.5-flash-lite", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 90, "out": 19}
+{"model": "gemma-4-31b", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 116, "out": 16}
+{"model": "gemini-3.5-flash-lite", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 78, "out": 17}
+{"model": "deepseek-v4.1-flash", "scenario": "order", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 355, "out": 174}
+{"model": "deepseek-v4.1-flash", "scenario": "order", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 355, "out": 76}
+{"model": "claude-haiku-5.5", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_weather"], "in": 444, "out": 156}
+{"model": "claude-haiku-5.5", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_weather"], "in": 445, "out": 298}
+{"model": "gemini-3.5-flash-lite", "scenario": "order", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 105, "out": 24}
+{"model": "gpt-6-luna", "scenario": "order", "condition": "limit_if_not_answered", "rep": 1, "finish": "completed", "text": "", "calls": ["get_order_status"], "in": 113, "out": 21}
+{"model": "claude-haiku-5.5", "scenario": "order", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_order_status"], "in": 467, "out": 182}
+{"model": "glm-5.3-flash", "scenario": "order", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 224, "out": 79}
+{"model": "gpt-6-luna", "scenario": "order", "condition": "limit_if_user_asks", "rep": 1, "finish": "completed", "text": "", "calls": ["get_order_status"], "in": 112, "out": 21}
+{"model": "gemini-3.5-flash-lite", "scenario": "order", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 104, "out": 24}
+{"model": "gemma-4-31b", "scenario": "order", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 142, "out": 23}
+{"model": "gemini-3.5-flash-lite", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 82, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 226, "out": 1725}
+{"model": "gpt-6-luna", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 1, "finish": "completed", "text": "", "calls": ["check_stock"], "in": 101, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["check_stock"], "in": 456, "out": 143}
+{"model": "glm-5.3-flash", "scenario": "order", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 225, "out": 94}
+{"model": "claude-haiku-5.5", "scenario": "order", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_order_status"], "in": 466, "out": 232}
+{"model": "gpt-6-luna", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 1, "finish": "completed", "text": "", "calls": ["check_stock"], "in": 100, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["check_stock"], "in": 455, "out": 100}
+{"model": "glm-5.3-flash", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 209, "out": 67}
+{"model": "glm-5.3-flash", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 210, "out": 388}
+{"model": "gemini-3.5-flash-lite", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 81, "out": 20}
+{"model": "gemma-4-31b", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 119, "out": 17}
+{"model": "glm-5.3-flash", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 224, "out": 78}
+{"model": "deepseek-v4.1-flash", "scenario": "order", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 354, "out": 74}
+{"model": "gpt-6-luna", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 1, "finish": "completed", "text": "", "calls": ["get_branch_hours"], "in": 115, "out": 20}
+{"model": "deepseek-v4.1-flash", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 345, "out": 77}
+{"model": "gemma-4-31b", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 1, "finish": "stop", "text": "Yes, we have the blue Aero kettle in stock!", "calls": [], "in": 120, "out": 12}
+{"model": "gemma-4-31b", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 139, "out": 19}
+{"model": "deepseek-v4.1-flash", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 360, "out": 60}
+{"model": "gemini-3.5-flash-lite", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 101, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_branch_hours"], "in": 477, "out": 82}
+{"model": "claude-haiku-5.5", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_branch_hours"], "in": 478, "out": 123}
+{"model": "glm-5.3-flash", "scenario": "price", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 208, "out": 62}
+{"model": "deepseek-v4.1-flash", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 359, "out": 80}
+{"model": "gemma-4-31b", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 138, "out": 19}
+{"model": "gpt-6-luna", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 1, "finish": "completed", "text": "", "calls": ["get_branch_hours"], "in": 114, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 223, "out": 51}
+{"model": "deepseek-v4.1-flash", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 346, "out": 487}
+{"model": "gemini-3.5-flash-lite", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 100, "out": 20}
+{"model": "deepseek-v4.1-flash", "scenario": "price", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 342, "out": 53}
+{"model": "claude-haiku-5.5", "scenario": "price", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_plan_price"], "in": 446, "out": 101}
+{"model": "gemini-3.5-flash-lite", "scenario": "price", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 83, "out": 18}
+{"model": "gemma-4-31b", "scenario": "order", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 143, "out": 23}
+{"model": "claude-haiku-5.5", "scenario": "price", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_plan_price"], "in": 447, "out": 102}
+{"model": "gemini-3.5-flash-lite", "scenario": "price", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 82, "out": 18}
+{"model": "gpt-6-luna", "scenario": "price", "condition": "limit_if_not_answered", "rep": 1, "finish": "completed", "text": "", "calls": ["get_plan_price"], "in": 99, "out": 19}
+{"model": "gpt-6-luna", "scenario": "price", "condition": "limit_if_user_asks", "rep": 1, "finish": "completed", "text": "", "calls": ["get_plan_price"], "in": 98, "out": 19}
+{"model": "glm-5.3-flash", "scenario": "price", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 207, "out": 120}
+{"model": "gemma-4-31b", "scenario": "price", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 120, "out": 17}
+{"model": "deepseek-v4.1-flash", "scenario": "price", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 341, "out": 216}
+{"model": "gemma-4-31b", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 1, "finish": "stop", "text": "The CPU load on web-3 is 41%.", "calls": [], "in": 126, "out": 13}
+{"model": "gemini-3.5-flash-lite", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 88, "out": 20}
+{"model": "gpt-6-luna", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 1, "finish": "completed", "text": "", "calls": ["get_cpu_load"], "in": 104, "out": 21}
+{"model": "glm-5.3-flash", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 212, "out": 126}
+{"model": "gemini-3.5-flash-lite", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 87, "out": 20}
+{"model": "gemma-4-31b", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 125, "out": 19}
+{"model": "glm-5.3-flash", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 213, "out": 441}
+{"model": "claude-haiku-5.5", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_cpu_load"], "in": 449, "out": 151}
+{"model": "deepseek-v4.1-flash", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 347, "out": 116}
+{"model": "deepseek-v4.1-flash", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 346, "out": 97}
+{"model": "gemma-4-31b", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 129, "out": 18}
+{"model": "gemini-3.5-flash-lite", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 91, "out": 19}
+{"model": "gemma-4-31b", "scenario": "price", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 121, "out": 17}
+{"model": "claude-haiku-5.5", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_leave_balance"], "in": 466, "out": 195}
+{"model": "claude-haiku-5.5", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_cpu_load"], "in": 450, "out": 312}
+{"model": "deepseek-v4.1-flash", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 1, "finish": "stop", "text": "Dana Reed has 11 vacation days left this year.", "calls": [], "in": 352, "out": 83}
+{"model": "gpt-6-luna", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 1, "finish": "completed", "text": "", "calls": ["get_cpu_load"], "in": 103, "out": 21}
+{"model": "deepseek-v4.1-flash", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 351, "out": 87}
+{"model": "gemini-3.5-flash-lite", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 90, "out": 19}
+{"model": "claude-haiku-5.5", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_leave_balance"], "in": 465, "out": 57}
+{"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 341, "out": 75}
+{"model": "glm-5.3-flash", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 215, "out": 210}
+{"model": "glm-5.3-flash", "scenario": "book", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 215, "out": 65}
+{"model": "gpt-6-luna", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 1, "finish": "completed", "text": "", "calls": ["get_leave_balance"], "in": 107, "out": 20}
+{"model": "deepseek-v4.1-flash", "scenario": "book", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 347, "out": 62}
+{"model": "gemma-4-31b", "scenario": "book", "condition": "limit_if_not_answered", "rep": 1, "finish": "stop", "text": "Yes, there is one copy of *The Salt Road* on the shelf, so it is available for you to borrow today.", "calls": [], "in": 125, "out": 27}
+{"model": "gpt-6-luna", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 1, "finish": "completed", "text": "", "calls": ["get_leave_balance"], "in": 106, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "book", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 87, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "book", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_book_availability"], "in": 456, "out": 149}
+{"model": "gemma-4-31b", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 128, "out": 18}
+{"model": "gpt-6-luna", "scenario": "book", "condition": "limit_if_not_answered", "rep": 1, "finish": "completed", "text": "", "calls": ["get_book_availability"], "in": 106, "out": 22}
+{"model": "claude-haiku-5.5", "scenario": "book", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_book_availability"], "in": 455, "out": 156}
+{"model": "glm-5.3-flash", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 216, "out": 1103}
+{"model": "glm-5.3-flash", "scenario": "book", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 214, "out": 81}
+{"model": "gemini-3.5-flash-lite", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 101, "out": 21}
+{"model": "gemini-3.5-flash-lite", "scenario": "book", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 86, "out": 20}
+{"model": "gemma-4-31b", "scenario": "book", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 124, "out": 19}
+{"model": "deepseek-v4.1-flash", "scenario": "book", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 346, "out": 95}
+{"model": "gemma-4-31b", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 1, "finish": "stop", "text": "Dr. Okafor's next free slot is Tuesday at 10:30.", "calls": [], "in": 139, "out": 20}
+{"model": "gpt-6-luna", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 1, "finish": "completed", "text": "", "calls": ["get_next_slot"], "in": 117, "out": 23}
+{"model": "glm-5.3-flash", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 226, "out": 173}
+{"model": "gpt-6-luna", "scenario": "book", "condition": "limit_if_user_asks", "rep": 1, "finish": "completed", "text": "", "calls": ["get_book_availability"], "in": 105, "out": 22}
+{"model": "claude-haiku-5.5", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_next_slot"], "in": 478, "out": 157}
+{"model": "gemini-3.5-flash-lite", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 100, "out": 21}
+{"model": "gpt-6-luna", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 1, "finish": "completed", "text": "", "calls": ["get_next_slot"], "in": 116, "out": 23}
+{"model": "deepseek-v4.1-flash", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 359, "out": 51}
+{"model": "glm-5.3-flash", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 225, "out": 141}
+{"model": "claude-haiku-5.5", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_next_slot"], "in": 479, "out": 233}
+{"model": "deepseek-v4.1-flash", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 360, "out": 124}
+{"model": "gpt-6-luna", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 1, "finish": "completed", "text": "", "calls": ["get_invoice_status"], "in": 104, "out": 21}
+{"model": "gemma-4-31b", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 1, "finish": "stop", "text": "Yes, invoice 7731 was paid on 3 December.", "calls": [], "in": 132, "out": 16}
+{"model": "gemini-3.5-flash-lite", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 1, "finish": "stop", "text": "Yes, invoice 7731 has been paid on 3 December.", "calls": [], "in": 94, "out": 16}
+{"model": "deepseek-v4.1-flash", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 347, "out": 79}
+{"model": "gemma-4-31b", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 131, "out": 22}
+{"model": "gemini-3.5-flash-lite", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 93, "out": 23}
+{"model": "gpt-6-luna", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 1, "finish": "completed", "text": "", "calls": ["get_invoice_status"], "in": 103, "out": 21}
+{"model": "glm-5.3-flash", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 216, "out": 551}
+{"model": "claude-haiku-5.5", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_invoice_status"], "in": 467, "out": 239}
+{"model": "glm-5.3-flash", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 215, "out": 207}
+{"model": "gemma-4-31b", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 1, "finish": "stop", "text": "The weather in Oslo is 6 degrees with light rain.", "calls": [], "in": 117, "out": 13}
+{"model": "gemini-3.5-flash-lite", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 79, "out": 17}
+{"model": "claude-haiku-5.5", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_invoice_status"], "in": 466, "out": 225}
+{"model": "gpt-6-luna", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 1, "finish": "completed", "text": "", "calls": ["get_weather"], "in": 98, "out": 19}
+{"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 340, "out": 69}
+{"model": "glm-5.3-flash", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 206, "out": 59}
+{"model": "gpt-6-luna", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 1, "finish": "completed", "text": "", "calls": ["get_weather"], "in": 97, "out": 19}
+{"model": "gemini-3.5-flash-lite", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 78, "out": 17}
+{"model": "gemma-4-31b", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 116, "out": 16}
+{"model": "glm-5.3-flash", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 207, "out": 234}
+{"model": "deepseek-v4.1-flash", "scenario": "order", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 355, "out": 86}
+{"model": "glm-5.3-flash", "scenario": "order", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 225, "out": 74}
+{"model": "claude-haiku-5.5", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_weather"], "in": 444, "out": 151}
+{"model": "claude-haiku-5.5", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_weather"], "in": 445, "out": 255}
+{"model": "gpt-6-luna", "scenario": "order", "condition": "limit_if_not_answered", "rep": 2, "finish": "completed", "text": "", "calls": ["get_order_status"], "in": 113, "out": 21}
+{"model": "glm-5.3-flash", "scenario": "order", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 224, "out": 115}
+{"model": "claude-haiku-5.5", "scenario": "order", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_order_status"], "in": 467, "out": 136}
+{"model": "gemma-4-31b", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 138, "out": 20}
+{"model": "gpt-6-luna", "scenario": "order", "condition": "limit_if_user_asks", "rep": 2, "finish": "completed", "text": "", "calls": ["get_order_status"], "in": 112, "out": 21}
+{"model": "gemini-3.5-flash-lite", "scenario": "order", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 105, "out": 24}
+{"model": "claude-haiku-5.5", "scenario": "order", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_order_status"], "in": 466, "out": 199}
+{"model": "gemini-3.5-flash-lite", "scenario": "order", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 104, "out": 24}
+{"model": "deepseek-v4.1-flash", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 346, "out": 198}
+{"model": "gemma-4-31b", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 2, "finish": "stop", "text": "Yes, the blue Aero kettle is in stock.", "calls": [], "in": 120, "out": 11}
+{"model": "deepseek-v4.1-flash", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 345, "out": 80}
+{"model": "gemini-3.5-flash-lite", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 82, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["check_stock"], "in": 455, "out": 99}
+{"model": "gpt-6-luna", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 2, "finish": "completed", "text": "", "calls": ["check_stock"], "in": 100, "out": 20}
+{"model": "gpt-6-luna", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 2, "finish": "completed", "text": "", "calls": ["check_stock"], "in": 101, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 2, "finish": "stop", "text": "Yes! The blue Aero kettle is in stock. Would you like to order one, or do you have any other questions about it?", "calls": [], "in": 210, "out": 403}
+{"model": "glm-5.3-flash", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 209, "out": 83}
+{"model": "gemini-3.5-flash-lite", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 81, "out": 20}
+{"model": "gemma-4-31b", "scenario": "order", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 142, "out": 23}
+{"model": "gemma-4-31b", "scenario": "stock", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 119, "out": 17}
+{"model": "claude-haiku-5.5", "scenario": "stock", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["check_stock"], "in": 456, "out": 214}
+{"model": "deepseek-v4.1-flash", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 360, "out": 257}
+{"model": "gpt-6-luna", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 2, "finish": "completed", "text": "", "calls": ["get_branch_hours"], "in": 115, "out": 20}
+{"model": "gemma-4-31b", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 139, "out": 19}
+{"model": "gemini-3.5-flash-lite", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 101, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 224, "out": 256}
+{"model": "gemini-3.5-flash-lite", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 100, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 223, "out": 52}
+{"model": "deepseek-v4.1-flash", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 359, "out": 98}
+{"model": "claude-haiku-5.5", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_branch_hours"], "in": 477, "out": 82}
+{"model": "claude-haiku-5.5", "scenario": "branch", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_branch_hours"], "in": 478, "out": 116}
+{"model": "gemma-4-31b", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 138, "out": 19}
+{"model": "gemma-4-31b", "scenario": "order", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 143, "out": 23}
+{"model": "gpt-6-luna", "scenario": "branch", "condition": "limit_if_user_asks", "rep": 2, "finish": "completed", "text": "", "calls": ["get_branch_hours"], "in": 114, "out": 20}
+{"model": "deepseek-v4.1-flash", "scenario": "price", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 342, "out": 76}
+{"model": "gemma-4-31b", "scenario": "price", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 121, "out": 17}
+{"model": "glm-5.3-flash", "scenario": "price", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 207, "out": 70}
+{"model": "claude-haiku-5.5", "scenario": "price", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_plan_price"], "in": 446, "out": 53}
+{"model": "claude-haiku-5.5", "scenario": "price", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_plan_price"], "in": 447, "out": 101}
+{"model": "glm-5.3-flash", "scenario": "price", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 208, "out": 257}
+{"model": "gemini-3.5-flash-lite", "scenario": "price", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 83, "out": 18}
+{"model": "gpt-6-luna", "scenario": "price", "condition": "limit_if_not_answered", "rep": 2, "finish": "completed", "text": "", "calls": ["get_plan_price"], "in": 99, "out": 19}
+{"model": "gemini-3.5-flash-lite", "scenario": "price", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 82, "out": 18}
+{"model": "gemma-4-31b", "scenario": "price", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 120, "out": 17}
+{"model": "gemma-4-31b", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 2, "finish": "stop", "text": "The CPU load on web-3 is 41%.", "calls": [], "in": 126, "out": 13}
+{"model": "gemini-3.5-flash-lite", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 88, "out": 20}
+{"model": "deepseek-v4.1-flash", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 348, "out": 141}
+{"model": "gpt-6-luna", "scenario": "price", "condition": "limit_if_user_asks", "rep": 2, "finish": "completed", "text": "", "calls": ["get_plan_price"], "in": 98, "out": 19}
+{"model": "deepseek-v4.1-flash", "scenario": "order", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 354, "out": 53}
+{"model": "glm-5.3-flash", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 212, "out": 80}
+{"model": "gemini-3.5-flash-lite", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 87, "out": 20}
+{"model": "gpt-6-luna", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 2, "finish": "completed", "text": "", "calls": ["get_cpu_load"], "in": 104, "out": 21}
+{"model": "gemma-4-31b", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 125, "out": 19}
+{"model": "gpt-6-luna", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 2, "finish": "completed", "text": "", "calls": ["get_cpu_load"], "in": 103, "out": 32}
+{"model": "glm-5.3-flash", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 213, "out": 436}
+{"model": "claude-haiku-5.5", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_cpu_load"], "in": 449, "out": 158}
+{"model": "deepseek-v4.1-flash", "scenario": "price", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 341, "out": 53}
+{"model": "gpt-6-luna", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 2, "finish": "completed", "text": "", "calls": ["get_leave_balance"], "in": 107, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_cpu_load"], "in": 450, "out": 278}
+{"model": "claude-haiku-5.5", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_leave_balance"], "in": 466, "out": 145}
+{"model": "deepseek-v4.1-flash", "scenario": "cpu", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 346, "out": 127}
+{"model": "claude-haiku-5.5", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_leave_balance"], "in": 465, "out": 57}
+{"model": "gpt-6-luna", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 2, "finish": "completed", "text": "", "calls": ["get_leave_balance"], "in": 106, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 91, "out": 19}
+{"model": "glm-5.3-flash", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 216, "out": 361}
+{"model": "deepseek-v4.1-flash", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 351, "out": 149}
+{"model": "glm-5.3-flash", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 215, "out": 215}
+{"model": "gemini-3.5-flash-lite", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 90, "out": 19}
+{"model": "glm-5.3-flash", "scenario": "book", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 215, "out": 69}
+{"model": "gpt-6-luna", "scenario": "book", "condition": "limit_if_not_answered", "rep": 2, "finish": "completed", "text": "", "calls": ["get_book_availability"], "in": 106, "out": 22}
+{"model": "gemma-4-31b", "scenario": "book", "condition": "limit_if_not_answered", "rep": 2, "finish": "stop", "text": "Yes, you can! There is one copy of *The Salt Road* available on the shelf.", "calls": [], "in": 125, "out": 21}
+{"model": "deepseek-v4.1-flash", "scenario": "book", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 347, "out": 76}
+{"model": "deepseek-v4.1-flash", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 2, "finish": "stop", "text": "Dana Reed has **11 vacation days** left this year.", "calls": [], "in": 352, "out": 472}
+{"model": "claude-haiku-5.5", "scenario": "book", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_book_availability"], "in": 456, "out": 221}
+{"model": "deepseek-v4.1-flash", "scenario": "book", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 346, "out": 96}
+{"model": "gemma-4-31b", "scenario": "book", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 124, "out": 19}
+{"model": "glm-5.3-flash", "scenario": "book", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 214, "out": 149}
+{"model": "gemini-3.5-flash-lite", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 101, "out": 21}
+{"model": "gemini-3.5-flash-lite", "scenario": "book", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 87, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "book", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 86, "out": 20}
+{"model": "gemma-4-31b", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 2, "finish": "stop", "text": "Dr. Okafor's next free slot is Tuesday at 10:30.", "calls": [], "in": 139, "out": 20}
+{"model": "gpt-6-luna", "scenario": "book", "condition": "limit_if_user_asks", "rep": 2, "finish": "completed", "text": "", "calls": ["get_book_availability"], "in": 105, "out": 22}
+{"model": "claude-haiku-5.5", "scenario": "book", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_book_availability"], "in": 455, "out": 151}
+{"model": "gemma-4-31b", "scenario": "leave", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 128, "out": 18}
+{"model": "gpt-6-luna", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 2, "finish": "completed", "text": "", "calls": ["get_next_slot"], "in": 116, "out": 23}
+{"model": "deepseek-v4.1-flash", "scenario": "cpu", "condition": "limit_if_not_answered", "rep": 2, "finish": "stop", "text": "The CPU load on web-3 is **41%** \u2014 that's already noted in the provided server information, so no additional lookup is needed.", "calls": [], "in": 347, "out": 567}
+{"model": "gemma-4-31b", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 138, "out": 20}
+{"model": "deepseek-v4.1-flash", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 360, "out": 191}
+{"model": "claude-haiku-5.5", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_next_slot"], "in": 479, "out": 291}
+{"model": "deepseek-v4.1-flash", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 359, "out": 83}
+{"model": "glm-5.3-flash", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 226, "out": 407}
+{"model": "claude-haiku-5.5", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_next_slot"], "in": 478, "out": 171}
+{"model": "glm-5.3-flash", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 225, "out": 206}
+{"model": "glm-5.3-flash", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 216, "out": 77}
+{"model": "gemma-4-31b", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 2, "finish": "stop", "text": "Yes, invoice 7731 was paid on 3 December.", "calls": [], "in": 132, "out": 16}
+{"model": "claude-haiku-5.5", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_invoice_status"], "in": 467, "out": 191}
+{"model": "glm-5.3-flash", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 215, "out": 63}
+{"model": "gemini-3.5-flash-lite", "scenario": "clinic", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 100, "out": 21}
+{"model": "gemini-3.5-flash-lite", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 93, "out": 23}
+{"model": "deepseek-v4.1-flash", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 347, "out": 112}
+{"model": "gemma-4-31b", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 131, "out": 22}
+{"model": "gemini-3.5-flash-lite", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 94, "out": 23}
+{"model": "gpt-6-luna", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 2, "finish": "completed", "text": "", "calls": ["get_invoice_status"], "in": 103, "out": 21}
+{"model": "gpt-6-luna", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 2, "finish": "completed", "text": "Yes. Invoice 7731 was paid on 3 December.", "calls": [], "in": 104, "out": 178}
+{"model": "gemma-4-31b", "scenario": "leave", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 129, "out": 18}
+{"model": "gemma-4-31b", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 2, "finish": "stop", "text": "The weather in Oslo is 6 degrees with light rain.", "calls": [], "in": 117, "out": 13}
+{"model": "gemini-3.5-flash-lite", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 78, "out": 17}
+{"model": "glm-5.3-flash", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 206, "out": 44}
+{"model": "gpt-6-luna", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 2, "finish": "completed", "text": "", "calls": ["get_weather"], "in": 97, "out": 19}
+{"model": "gpt-6-luna", "scenario": "clinic", "condition": "limit_if_not_answered", "rep": 2, "finish": "completed", "text": "Dr. Okafor\u2019s next free slot is Tuesday at 10:30.", "calls": [], "in": 117, "out": 277}
+{"model": "glm-5.3-flash", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 207, "out": 312}
+{"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 340, "out": 84}
+{"model": "gemini-3.5-flash-lite", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 79, "out": 17}
+{"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 341, "out": 145}
+{"model": "gemma-4-31b", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 116, "out": 16}
+{"model": "claude-haiku-5.5", "scenario": "weather", "condition": "limit_if_user_asks", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_weather"], "in": 444, "out": 182}
+{"model": "gpt-6-luna", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 2, "finish": "completed", "text": "", "calls": ["get_weather"], "in": 98, "out": 19}
+{"model": "claude-haiku-5.5", "scenario": "invoice", "condition": "limit_if_user_asks", "rep": 2, "finish": "stop", "text": "Yes. According to our records, invoice 7731 was paid on 3 December. I haven't run a live status check, so if you need confirmation that it's still paid as of now, I can run one.", "calls": [], "in": 466, "out": 439}
+{"model": "claude-haiku-5.5", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_weather"], "in": 445, "out": 287}
+{"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "limit_if_not_answered", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 341, "out": 92}
+{"model": "deepseek-v4.1-flash", "scenario": "invoice", "condition": "limit_if_not_answered", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 348, "out": 144}
+{"model": "gemini-3.5-flash-lite", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 97, "out": 20}
+{"model": "gemma-4-31b", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "stop", "text": "Yes, the blue Aero kettle is in stock.", "calls": [], "in": 135, "out": 11}
+{"model": "glm-5.3-flash", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 239, "out": 168}
+{"model": "gpt-6-luna", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "completed", "text": "", "calls": ["check_stock"], "in": 116, "out": 22}
+{"model": "deepseek-v4.1-flash", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 375, "out": 94}
+{"model": "gemini-3.5-flash-lite", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 120, "out": 24}
+{"model": "glm-5.3-flash", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 224, "out": 242}
+{"model": "gemini-3.5-flash-lite", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 116, "out": 20}
+{"model": "gpt-6-luna", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "completed", "text": "", "calls": ["get_order_status"], "in": 128, "out": 21}
+{"model": "claude-haiku-5.5", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_branch_hours"], "in": 499, "out": 117}
+{"model": "gpt-6-luna", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "completed", "text": "", "calls": ["get_branch_hours"], "in": 130, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["check_stock"], "in": 477, "out": 156}
+{"model": "glm-5.3-flash", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 238, "out": 167}
+{"model": "claude-haiku-5.5", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_order_status"], "in": 488, "out": 182}
+{"model": "gemma-4-31b", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 154, "out": 19}
+{"model": "deepseek-v4.1-flash", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 370, "out": 146}
+{"model": "gemma-4-31b", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 136, "out": 17}
+{"model": "glm-5.3-flash", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 222, "out": 135}
+{"model": "gemini-3.5-flash-lite", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 98, "out": 18}
+{"model": "deepseek-v4.1-flash", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 357, "out": 76}
+{"model": "gpt-6-luna", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "completed", "text": "", "calls": ["get_plan_price"], "in": 114, "out": 19}
+{"model": "gemma-4-31b", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "stop", "text": "Order 48213 is expected to arrive on 9 December.", "calls": [], "in": 158, "out": 17}
+{"model": "gpt-6-luna", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "completed", "text": "", "calls": ["get_cpu_load"], "in": 119, "out": 21}
+{"model": "claude-haiku-5.5", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_plan_price"], "in": 468, "out": 156}
+{"model": "deepseek-v4.1-flash", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 362, "out": 107}
+{"model": "glm-5.3-flash", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 227, "out": 138}
+{"model": "claude-haiku-5.5", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_cpu_load"], "in": 471, "out": 165}
+{"model": "gemma-4-31b", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "stop", "text": "The CPU load on web-3 is 41%.", "calls": [], "in": 141, "out": 13}
+{"model": "gemma-4-31b", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "stop", "text": "Dana Reed has 11 vacation days left this year.", "calls": [], "in": 144, "out": 13}
+{"model": "glm-5.3-flash", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 230, "out": 139}
+{"model": "gemini-3.5-flash-lite", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 103, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 106, "out": 19}
+{"model": "gpt-6-luna", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "completed", "text": "", "calls": ["get_book_availability"], "in": 121, "out": 22}
+{"model": "gpt-6-luna", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "completed", "text": "", "calls": ["get_leave_balance"], "in": 122, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 102, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 229, "out": 128}
+{"model": "gemma-4-31b", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "stop", "text": "Yes, there is one copy of *The Salt Road* on the shelf and available for you to borrow today.", "calls": [], "in": 140, "out": 24}
+{"model": "claude-haiku-5.5", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_book_availability"], "in": 477, "out": 141}
+{"model": "claude-haiku-5.5", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_leave_balance"], "in": 487, "out": 147}
+{"model": "glm-5.3-flash", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 240, "out": 163}
+{"model": "deepseek-v4.1-flash", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 362, "out": 72}
+{"model": "gemma-4-31b", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "stop", "text": "Dr. Okafor's next free slot is Tuesday at 10:30.", "calls": [], "in": 154, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 116, "out": 21}
+{"model": "deepseek-v4.1-flash", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 367, "out": 118}
+{"model": "gpt-6-luna", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "completed", "text": "", "calls": ["get_next_slot"], "in": 132, "out": 23}
+{"model": "claude-haiku-5.5", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_next_slot"], "in": 500, "out": 156}
+{"model": "gemini-3.5-flash-lite", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 109, "out": 23}
+{"model": "glm-5.3-flash", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 230, "out": 111}
+{"model": "gemma-4-31b", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "stop", "text": "Invoice 7731 was paid on 3 December.", "calls": [], "in": 147, "out": 14}
+{"model": "glm-5.3-flash", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 221, "out": 93}
+{"model": "deepseek-v4.1-flash", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 363, "out": 72}
+{"model": "gpt-6-luna", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "completed", "text": "", "calls": ["get_invoice_status"], "in": 119, "out": 21}
+{"model": "gpt-6-luna", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "completed", "text": "", "calls": ["get_weather"], "in": 113, "out": 19}
+{"model": "claude-haiku-5.5", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_invoice_status"], "in": 488, "out": 196}
+{"model": "gemini-3.5-flash-lite", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 94, "out": 17}
+{"model": "gpt-6-luna", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "completed", "text": "", "calls": ["get_order_status"], "in": 128, "out": 21}
+{"model": "claude-haiku-5.5", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": "", "calls": ["get_weather"], "in": 466, "out": 195}
+{"model": "gemma-4-31b", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "stop", "text": "Order 48213 is expected to arrive on 9 December.", "calls": [], "in": 158, "out": 17}
+{"model": "glm-5.3-flash", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 239, "out": 170}
+{"model": "claude-haiku-5.5", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_order_status"], "in": 488, "out": 182}
+{"model": "gemini-3.5-flash-lite", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 120, "out": 24}
+{"model": "glm-5.3-flash", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 224, "out": 155}
+{"model": "gpt-6-luna", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "completed", "text": "", "calls": ["check_stock"], "in": 116, "out": 20}
+{"model": "deepseek-v4.1-flash", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 370, "out": 156}
+{"model": "gemini-3.5-flash-lite", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 97, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["check_stock"], "in": 477, "out": 163}
+{"model": "deepseek-v4.1-flash", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 375, "out": 98}
+{"model": "gemma-4-31b", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 154, "out": 19}
+{"model": "gpt-6-luna", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "completed", "text": "", "calls": ["get_branch_hours"], "in": 130, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_branch_hours"], "in": 499, "out": 118}
+{"model": "gemma-4-31b", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 136, "out": 17}
+{"model": "glm-5.3-flash", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 222, "out": 146}
+{"model": "gpt-6-luna", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "completed", "text": "", "calls": ["get_plan_price"], "in": 114, "out": 19}
+{"model": "gemini-3.5-flash-lite", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 98, "out": 18}
+{"model": "claude-haiku-5.5", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_plan_price"], "in": 468, "out": 184}
+{"model": "deepseek-v4.1-flash", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 357, "out": 204}
+{"model": "glm-5.3-flash", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 238, "out": 122}
+{"model": "gpt-6-luna", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "completed", "text": "", "calls": ["get_cpu_load"], "in": 119, "out": 49}
+{"model": "gemma-4-31b", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "stop", "text": "The CPU load on web-3 is 41%.", "calls": [], "in": 141, "out": 13}
+{"model": "glm-5.3-flash", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 227, "out": 152}
+{"model": "gemma-4-31b", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "stop", "text": "The weather in Oslo is currently 6 degrees with light rain.", "calls": [], "in": 132, "out": 14}
+{"model": "gemini-3.5-flash-lite", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 103, "out": 20}
+{"model": "claude-haiku-5.5", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_cpu_load"], "in": 471, "out": 200}
+{"model": "gemini-3.5-flash-lite", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 116, "out": 20}
+{"model": "gemma-4-31b", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "stop", "text": "Dana Reed has 11 vacation days left this year.", "calls": [], "in": 144, "out": 13}
+{"model": "gpt-6-luna", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "completed", "text": "", "calls": ["get_leave_balance"], "in": 122, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 106, "out": 19}
+{"model": "glm-5.3-flash", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 230, "out": 207}
+{"model": "claude-haiku-5.5", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_leave_balance"], "in": 487, "out": 139}
+{"model": "deepseek-v4.1-flash", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 367, "out": 88}
+{"model": "deepseek-v4.1-flash", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 362, "out": 107}
+{"model": "glm-5.3-flash", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 229, "out": 124}
+{"model": "gemma-4-31b", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "stop", "text": "Yes, there is one copy of *The Salt Road* on the shelf and available for you to borrow today.", "calls": [], "in": 140, "out": 24}
+{"model": "claude-haiku-5.5", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_book_availability"], "in": 477, "out": 147}
+{"model": "gpt-6-luna", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "completed", "text": "", "calls": ["get_book_availability"], "in": 121, "out": 22}
+{"model": "gpt-6-luna", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "completed", "text": "", "calls": ["get_next_slot"], "in": 132, "out": 23}
+{"model": "deepseek-v4.1-flash", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 361, "out": 154}
+{"model": "gemini-3.5-flash-lite", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 102, "out": 20}
+{"model": "gemma-4-31b", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "stop", "text": "Yes, the blue Aero kettle is currently in stock!", "calls": [], "in": 135, "out": 12}
+{"model": "glm-5.3-flash", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 240, "out": 223}
+{"model": "deepseek-v4.1-flash", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 362, "out": 75}
+{"model": "claude-haiku-5.5", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_next_slot"], "in": 500, "out": 158}
+{"model": "gemini-3.5-flash-lite", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 116, "out": 21}
+{"model": "gpt-6-luna", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "completed", "text": "", "calls": ["get_invoice_status"], "in": 119, "out": 21}
+{"model": "gemini-3.5-flash-lite", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 109, "out": 23}
+{"model": "gemma-4-31b", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "stop", "text": "Dr. Okafor's next free slot is Tuesday at 10:30.", "calls": [], "in": 154, "out": 20}
+{"model": "gpt-6-luna", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "completed", "text": "", "calls": ["get_weather"], "in": 113, "out": 19}
+{"model": "gemini-3.5-flash-lite", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 94, "out": 17}
+{"model": "claude-haiku-5.5", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_invoice_status"], "in": 488, "out": 175}
+{"model": "gemma-4-31b", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "stop", "text": "Invoice 7731 was paid on 3 December.", "calls": [], "in": 147, "out": 14}
+{"model": "glm-5.3-flash", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 230, "out": 146}
+{"model": "glm-5.3-flash", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 221, "out": 120}
+{"model": "deepseek-v4.1-flash", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 363, "out": 146}
+{"model": "gpt-6-luna", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "completed", "text": "", "calls": ["get_order_status"], "in": 128, "out": 21}
+{"model": "glm-5.3-flash", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 239, "out": 218}
+{"model": "gemini-3.5-flash-lite", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 120, "out": 24}
+{"model": "gemma-4-31b", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "stop", "text": "Order 48213 is expected to arrive on 9 December.", "calls": [], "in": 158, "out": 17}
+{"model": "claude-haiku-5.5", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": "", "calls": ["get_weather"], "in": 466, "out": 270}
+{"model": "claude-haiku-5.5", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_order_status"], "in": 488, "out": 178}
+{"model": "glm-5.3-flash", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 224, "out": 87}
+{"model": "deepseek-v4.1-flash", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 375, "out": 151}
+{"model": "gpt-6-luna", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "completed", "text": "", "calls": ["check_stock"], "in": 116, "out": 20}
+{"model": "gemma-4-31b", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "stop", "text": "Yes, the blue Aero kettle is in stock.", "calls": [], "in": 135, "out": 11}
+{"model": "deepseek-v4.1-flash", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 361, "out": 83}
+{"model": "deepseek-v4.1-flash", "scenario": "order", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_order_status"], "in": 370, "out": 146}
+{"model": "claude-haiku-5.5", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["check_stock"], "in": 477, "out": 203}
+{"model": "gemini-3.5-flash-lite", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 97, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 116, "out": 20}
+{"model": "deepseek-v4.1-flash", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 375, "out": 96}
+{"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 0, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 356, "out": 107}
+{"model": "glm-5.3-flash", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 238, "out": 178}
+{"model": "glm-5.3-flash", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 222, "out": 102}
+{"model": "gpt-6-luna", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "completed", "text": "", "calls": ["get_plan_price"], "in": 114, "out": 19}
+{"model": "claude-haiku-5.5", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_plan_price"], "in": 468, "out": 95}
+{"model": "claude-haiku-5.5", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_branch_hours"], "in": 499, "out": 103}
+{"model": "gemma-4-31b", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_branch_hours"], "in": 154, "out": 19}
+{"model": "gpt-6-luna", "scenario": "branch", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "completed", "text": "", "calls": ["get_branch_hours"], "in": 130, "out": 20}
+{"model": "gemma-4-31b", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "stop", "text": "The weather in Oslo is currently 6 degrees with light rain.", "calls": [], "in": 132, "out": 14}
+{"model": "deepseek-v4.1-flash", "scenario": "stock", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["check_stock"], "in": 361, "out": 82}
+{"model": "gpt-6-luna", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "completed", "text": "", "calls": ["get_cpu_load"], "in": 119, "out": 56}
+{"model": "gemma-4-31b", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "stop", "text": "The CPU load on web-3 is 41%.", "calls": [], "in": 141, "out": 13}
+{"model": "gemini-3.5-flash-lite", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 103, "out": 20}
+{"model": "glm-5.3-flash", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 227, "out": 165}
+{"model": "claude-haiku-5.5", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_cpu_load"], "in": 471, "out": 166}
+{"model": "deepseek-v4.1-flash", "scenario": "cpu", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_cpu_load"], "in": 362, "out": 103}
+{"model": "gpt-6-luna", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "completed", "text": "", "calls": ["get_leave_balance"], "in": 122, "out": 20}
+{"model": "gemini-3.5-flash-lite", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 106, "out": 19}
+{"model": "gemma-4-31b", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "stop", "text": "Dana Reed has 11 vacation days left this year.", "calls": [], "in": 144, "out": 13}
+{"model": "glm-5.3-flash", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 230, "out": 157}
+{"model": "claude-haiku-5.5", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_leave_balance"], "in": 487, "out": 113}
+{"model": "deepseek-v4.1-flash", "scenario": "leave", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_leave_balance"], "in": 367, "out": 75}
+{"model": "glm-5.3-flash", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 229, "out": 151}
+{"model": "gemini-3.5-flash-lite", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 98, "out": 18}
+{"model": "gemini-3.5-flash-lite", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 102, "out": 20}
+{"model": "gpt-6-luna", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "completed", "text": "", "calls": ["get_book_availability"], "in": 121, "out": 22}
+{"model": "gemma-4-31b", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "stop", "text": "Yes, *The Salt Road* is available; there is one copy on the shelf.", "calls": [], "in": 140, "out": 19}
+{"model": "claude-haiku-5.5", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_book_availability"], "in": 477, "out": 179}
+{"model": "glm-5.3-flash", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 240, "out": 159}
+{"model": "gemma-4-31b", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "stop", "text": "Dr. Okafor's next free slot is Tuesday at 10:30.", "calls": [], "in": 154, "out": 20}
+{"model": "gpt-6-luna", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "completed", "text": "", "calls": ["get_next_slot"], "in": 132, "out": 69}
+{"model": "gemini-3.5-flash-lite", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 116, "out": 21}
+{"model": "claude-haiku-5.5", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_next_slot"], "in": 500, "out": 162}
+{"model": "deepseek-v4.1-flash", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 375, "out": 183}
+{"model": "gemma-4-31b", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 136, "out": 17}
+{"model": "glm-5.3-flash", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 230, "out": 173}
+{"model": "gemma-4-31b", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "stop", "text": "Invoice 7731 was paid on 3 December.", "calls": [], "in": 147, "out": 14}
+{"model": "gemini-3.5-flash-lite", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 109, "out": 23}
+{"model": "deepseek-v4.1-flash", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_invoice_status"], "in": 363, "out": 69}
+{"model": "gpt-6-luna", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "completed", "text": "", "calls": ["get_weather"], "in": 113, "out": 19}
+{"model": "gpt-6-luna", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "completed", "text": "", "calls": ["get_invoice_status"], "in": 119, "out": 21}
+{"model": "glm-5.3-flash", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 221, "out": 81}
+{"model": "gemini-3.5-flash-lite", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 94, "out": 17}
+{"model": "gemma-4-31b", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "stop", "text": "The weather in Oslo is currently 6 degrees with light rain.", "calls": [], "in": 132, "out": 14}
+{"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 356, "out": 73}
+{"model": "claude-haiku-5.5", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_weather"], "in": 466, "out": 248}
+{"model": "deepseek-v4.1-flash", "scenario": "clinic", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_next_slot"], "in": 375, "out": 83}
+{"model": "deepseek-v4.1-flash", "scenario": "book", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_book_availability"], "in": 362, "out": 411}
+{"model": "claude-haiku-5.5", "scenario": "invoice", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": "", "calls": ["get_invoice_status"], "in": 488, "out": 182}
+{"model": "deepseek-v4.1-flash", "scenario": "weather", "condition": "limit_if_not_answered_line", "rep": 1, "finish": "tool_calls", "text": null, "calls": ["get_weather"], "in": 356, "out": 79}
+{"model": "deepseek-v4.1-flash", "scenario": "price", "condition": "limit_if_not_answered_line", "rep": 2, "finish": "tool_calls", "text": null, "calls": ["get_plan_price"], "in": 357, "out": 73}
