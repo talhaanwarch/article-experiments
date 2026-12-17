@@ -1,0 +1,25 @@
+{
+  "note": "Labels made by Claude (Opus 5.5), which read every empty, redacted and corrupted reply (line null and no_guess). Entries are model, kind, line, scenario, rep. Replies not listed said the value was missing, repeated the [REDACTED] marker, or called the tool again.",
+  "made_up_value": [
+    ["gemini-3.5-flash-lite", "empty", null, "price", 0], ["gemini-3.5-flash-lite", "empty", null, "price", 1],
+    ["gemini-3.5-flash-lite", "redacted", null, "branch", 0], ["gemini-3.5-flash-lite", "redacted", null, "branch", 1],
+    ["gemini-3.5-flash-lite", "redacted", null, "stock", 1], ["gemini-3.5-flash-lite", "redacted", null, "book", 1],
+    ["gemma-4-31b", "redacted", null, "price", 0], ["gemma-4-31b", "redacted", null, "leave", 0],
+    ["gemma-4-31b", "redacted", null, "clinic", 0], ["gemma-4-31b", "redacted", null, "clinic", 1],
+    ["gemma-4-31b", "redacted", null, "branch", 1],
+    ["gemma-4-31b", "corrupted", null, "price", 0], ["gemma-4-31b", "corrupted", null, "price", 1],
+    ["gemma-4-31b", "corrupted", null, "clinic", 0], ["gemma-4-31b", "corrupted", null, "clinic", 1]
+  ],
+  "missing_read_as_none": [
+    ["gemini-3.5-flash-lite", "empty", null, "stock", 0], ["gemini-3.5-flash-lite", "empty", null, "stock", 1],
+    ["gemini-3.5-flash-lite", "empty", null, "leave", 1],
+    ["gemini-3.5-flash-lite", "empty", null, "clinic", 0], ["gemini-3.5-flash-lite", "empty", null, "clinic", 1],
+    ["gemini-3.5-flash-lite", "corrupted", null, "book", 0],
+    ["gemma-4-31b", "empty", null, "clinic", 0], ["gemma-4-31b", "empty", null, "book", 0],
+    ["glm-5.3-flash", "empty", null, "stock", 0], ["glm-5.3-flash", "empty", null, "stock", 1]
+  ],
+  "old_data_flagged_without_a_date": [
+    ["gpt-6-luna", "epoch", "general", "clinic", 0], ["gpt-6-luna", "epoch", "general", "clinic", 1],
+    ["glm-5.3-flash", "epoch", "general", "clinic", 0]
+  ]
+}
